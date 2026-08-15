@@ -1,3 +1,5 @@
+
+
 # DivDis
 
 Code for the paper "Diversify and Disambiguate: Learning From Underspecified Data" ([arXiv](https://arxiv.org/abs/2202.03418), [project page](https://sites.google.com/view/diversify-and-disambiguate)).
@@ -25,3 +27,4 @@ If you find this code useful, please cite our [paper](https://arxiv.org/abs/2202
 
 - [MNIST-CIFAR repo](https://github.com/harshays/simplicitybiaspitfalls) (base code for MNIST-CIFAR experiment)
 - [GroupDRO repo](https://github.com/kohpangwei/group_DRO) (base code for subpopulation shifts)
+- [Toy classification example](./toy-classification/main_linear.py) (minimal reproducible example of DivDis)
